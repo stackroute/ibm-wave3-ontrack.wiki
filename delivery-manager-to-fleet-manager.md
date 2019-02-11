@@ -1,0 +1,5 @@
+```
+{
+slots:[{day,slot,cost}]
+}
+```
