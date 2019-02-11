@@ -1,3 +1,4 @@
+input
 ```
 {
 orderId: int,
@@ -9,5 +10,10 @@ product:[{
  isFragile: boolean
 }]
 deliveryLocation: 'string'
+}
+```
+output
+```
+{
 }
 ```
