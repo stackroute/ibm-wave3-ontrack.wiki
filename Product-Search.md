@@ -1,4 +1,4 @@
 ``````
 search:{
-"productName":"Shoes"
+"productname":"Shoes"
 }
