@@ -12,8 +12,15 @@ product:[{
 deliveryLocation: 'string'
 }
 ```
-output
+output before booking
 ```
 {
+slots:[day,slot,cost]
+}
+```
+output after booking
+```
+{
+string: 'delivery successfully booked'
 }
 ```
