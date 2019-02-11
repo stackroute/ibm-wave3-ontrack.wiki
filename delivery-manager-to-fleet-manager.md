@@ -1,5 +1,13 @@
+input
 ```
 {
 slots:[{day,slot,cost}]
+}
+```
+output
+```
+{
+slots:[{day,slot,cost}],
+vehicle:[]
 }
 ```
