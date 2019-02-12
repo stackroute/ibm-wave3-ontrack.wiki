@@ -5,5 +5,6 @@ profile:{
 "city":"string",
 "state":"string",
 "mobileno.":"int",
-"pincode":"int"
+"pincode":"int",
+"gender":"string"
 }
