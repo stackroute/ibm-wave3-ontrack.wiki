@@ -1,0 +1,9 @@
+``````
+{
+"productid":"int",
+"productname":"string",
+"price":"int",
+"dimensions":"dimension",
+"weight":"int",
+"rating":"int"
+}
