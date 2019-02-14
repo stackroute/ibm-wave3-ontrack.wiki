@@ -1,5 +1,5 @@
 ```
 {
-slots:[day,slot,cost]
+slots:[day,slot,cost ]
 }
 ```
