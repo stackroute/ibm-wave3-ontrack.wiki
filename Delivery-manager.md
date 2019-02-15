@@ -1,4 +1,4 @@
-input
+input(HTTP Request)
 ```
 {
 orderId: int,
@@ -12,7 +12,7 @@ product:[{
 deliveryLocation: 'string'
 }
 ```
-output before booking
+output before booking(HTTP Response)
 ```
 {
 responseId:
