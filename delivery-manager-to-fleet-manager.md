@@ -2,8 +2,9 @@ input
 ```
 {
 orderId:
+Address:String
 Timestamp:
-vehicleId:
+containerId:
 AvalibaleContainerSize:
 slotBooking:
 {
@@ -16,7 +17,17 @@ cost:0
 output
 ```
 {
-slots:[{day,slot,cost}],
-vehicle:[]
+orderId:
+vehicaleId:
+Address:String
+Timestamp:
+containerId:
+AvalibaleContainerSize:
+slotBooking:
+{
+date:2/12/2019
+slotNo: 1,
+cost:0       
+}
 }
 ```
