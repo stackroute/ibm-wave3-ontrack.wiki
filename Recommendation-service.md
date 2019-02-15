@@ -12,7 +12,9 @@
 "name" : "String",
 "phno" : "String",
 "emailId" : "String",
-"gender" : "String"
+"gender" : "String",
+"RelationshipType" : "purchases",
+"products" : Product
 }
 
 create (user:User)
