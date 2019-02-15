@@ -1,10 +1,8 @@
 ``````
-if(payment==creditcard||debitcard){
+Input:
+{
+"userName":String
 "cardnumber":"int",
 "expirydate":"int",
 "cvv":"int"
 }
-else{
-"cash on delivery"
-}
-"price details"
