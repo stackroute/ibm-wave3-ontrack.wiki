@@ -3,7 +3,11 @@
 "productid":"int",
 "productname":"string",
 "price":"int",
-"dimensions":"dimension",
+"dimensions":{
+"height":
+"width":
+"length":
+}
 "weight":"int",
 "rating":"int"
 }
