@@ -10,7 +10,7 @@ vehicle:[{vehicleId}]
 }
 =======================================
 Input:
-
+{
 orderId:
 vehicaleId:
 Address:String
@@ -22,6 +22,7 @@ slotBooking:
 date:2/12/2019
 slotNo: 1,
 cost:0       
+}
 }
 
 
