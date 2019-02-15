@@ -20,7 +20,6 @@ orderId:
 Timestamp:
 slotAvailability:
 [ 
-vehicleId:
 AvalibaleContainerSize:
 {date:2/12/2019, availability:[
 {
