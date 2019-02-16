@@ -7,7 +7,6 @@
 "height":
 "width":
 "length":
-}
 "weight":"int",
 "rating":"int"
 }
